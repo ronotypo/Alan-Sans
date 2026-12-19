@@ -18,7 +18,8 @@ santé maladie
  ",
 "/dotaccentcomb.ss10/gravecomb.ss10/gravecomb.ss10/acutecomb.ss10/hungarumlautcomb.ss10/caroncomb.alt.ss10/circumflexcomb.ss10/caroncomb.ss10/brevecomb.ss10/tildecomb.ss10/commaturnedabovecomb.ss10/comma.ss10/commaaccentcomb.ss10/cedillacomb.ss10/dotaccentcomb.case.ss10/gravecomb.case.ss10/acutecomb.case.ss10/hungarumlautcomb.case.ss10/circumflexcomb.case.ss10/caroncomb.case.ss10/brevecomb.case.ss10/ringcomb.case.ss10/tildecomb.case.ss10/tildecomb.narrow.ss10",
 "/at.ss10",
-"ԶՋL2"
+"ԶՋL2",
+"٢٣"
 );
 axes = (
 {
@@ -65039,7 +65040,7 @@ unicode = 1633;
 glyphname = "two-ar";
 kernLeft = "one-ar";
 kernRight = "three-ar";
-lastChange = "2026-07-31 17:29:09 +0000";
+lastChange = "2026-12-19 16:55:32 +0000";
 layers = (
 {
 layerId = "D8D2F0D2-8948-448B-99CD-378CDFD0E0AE";
@@ -65089,7 +65090,7 @@ shapes = (
 {
 closed = 1;
 nodes = (
-(469,249,o),
+(479,249,o),
 (583,350,o),
 (583,501,cs),
 (583,643,o),
@@ -65097,20 +65098,20 @@ nodes = (
 (455,692,cs),
 (394,692,o),
 (352,655,o),
-(352,608,cs),
-(352,555,o),
+(352,606,cs),
+(352,565,o),
 (382,552,o),
-(382,515,cs),
+(382,513,cs),
 (382,476,o),
 (355,467,o),
-(322,467,cs),
+(326,467,cs),
 (280,467,o),
 (254,490,o),
 (252,538,c),
-(57,514,l),
-(62,296,o),
-(202,249,o),
-(322,249,cs)
+(157,514,l),
+(162,336,o),
+(240,249,o),
+(355,249,cs)
 );
 },
 {
@@ -65137,7 +65138,7 @@ unicode = 1634;
 glyphname = "three-ar";
 kernLeft = "one-ar";
 kernRight = "three-ar";
-lastChange = "2026-07-31 17:29:09 +0000";
+lastChange = "2026-12-19 16:55:49 +0000";
 layers = (
 {
 layerId = "D8D2F0D2-8948-448B-99CD-378CDFD0E0AE";
@@ -65209,7 +65210,7 @@ nodes = (
 (375,424,l),
 (387,296,o),
 (450,253,o),
-(533,253,cs),
+(529,253,cs),
 (653,253,o),
 (719,368,o),
 (719,500,cs),
@@ -65234,13 +65235,13 @@ nodes = (
 (300,480,o),
 (282,471,o),
 (266,471,cs),
-(245,471,o),
+(250,471,o),
 (233,480,o),
 (232,519,c),
-(111,516,l),
-(111,337,o),
-(183,253,o),
-(289,253,cs)
+(161,516,l),
+(161,337,o),
+(203,253,o),
+(303,253,cs)
 );
 },
 {
