@@ -18,8 +18,7 @@ santé maladie
  ",
 "/dotaccentcomb.ss10/gravecomb.ss10/gravecomb.ss10/acutecomb.ss10/hungarumlautcomb.ss10/caroncomb.alt.ss10/circumflexcomb.ss10/caroncomb.ss10/brevecomb.ss10/tildecomb.ss10/commaturnedabovecomb.ss10/comma.ss10/commaaccentcomb.ss10/cedillacomb.ss10/dotaccentcomb.case.ss10/gravecomb.case.ss10/acutecomb.case.ss10/hungarumlautcomb.case.ss10/circumflexcomb.case.ss10/caroncomb.case.ss10/brevecomb.case.ss10/ringcomb.case.ss10/tildecomb.case.ss10/tildecomb.narrow.ss10",
 "/at.ss10",
-"ԶՋL2",
-"٢٣"
+"ԶՋL2"
 );
 axes = (
 {
@@ -65868,7 +65867,7 @@ unicode = 1779;
 glyphname = "fourFarsi-ar";
 kernLeft = "one-ar";
 kernRight = "fourFarsi-ar";
-lastChange = "2026-07-31 17:29:09 +0000";
+lastChange = "2026-12-19 16:57:10 +0000";
 layers = (
 {
 layerId = "D8D2F0D2-8948-448B-99CD-378CDFD0E0AE";
@@ -65948,10 +65947,10 @@ nodes = (
 (276,440,o),
 (254,449,o),
 (251,537,c),
-(109,533,l),
-(109,315,o),
-(206,265,o),
-(320,265,cs)
+(159,533,l),
+(159,315,o),
+(226,265,o),
+(330,265,cs)
 );
 },
 {
@@ -65959,18 +65958,18 @@ closed = 1;
 nodes = (
 (584,440,l),
 (479,440,o),
-(462,457,o),
-(462,488,cs),
+(462,461,o),
+(462,486,cs),
 (462,509,o),
 (477,519,o),
-(495,519,cs),
+(498,519,cs),
 (525,519,o),
-(542,503,o),
+(543,503,o),
 (583,503,cs),
 (636,503,o),
-(664,539,o),
-(664,584,cs),
-(664,658,o),
+(668,531,o),
+(668,584,cs),
+(668,656,o),
 (611,692,o),
 (519,692,cs),
 (390,692,o),
